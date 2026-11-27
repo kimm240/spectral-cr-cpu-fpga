@@ -1,0 +1,361 @@
+{
+  "status": "passed",
+  "scope": "Vivado 2024.2 bitstream and PS init; physical Zynq-7020; 10 nonrandom 64x64 EnMAP tiles; CPU-FPGA-FPGA-CPU, 2 executions per variant; first-frame path setup to both cores done, excludes preload/startup/postcheck; Q20/sentinel board checks; ms estimate from separate calibration assuming stable clock.",
+  "calibration_sha256": "6cad0704f2f5692a9c48d5f9877ee75c0ff7c5b22421a498caf7028e7296e137",
+  "cpu_elf_sha256": "86ea153588ed83eea0435bd37b3cb3f28f1945076fb8fac5128c21e5b4dba8e7",
+  "fpga_elf_sha256": "c61ca55385d666235aa7c021226f4038c778fe085d6c73c2c31a45d12d71b86c",
+  "bit_sha256": "95ba9b2cd1d48fc5e18a9af2459af7ac91b54df2b3900074bfc526e636612f14",
+  "ps_init_sha256": "7912e75ab3b73e44708f6a1ed69155133ec3363cb7c2a74152cd1095ee4c27e8",
+  "cases": [
+    {
+      "tile": "nevada_p10",
+      "valid": 678,
+      "cpu_cycles": 5211601.5,
+      "fpga_cycles": 2980029.5,
+      "cpu_ms_estimate": 8.01694953448816,
+      "fpga_ms_estimate": 4.58414675657492,
+      "cpu_over_fpga": 1.74884225139382,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 5187231,
+          "sha256": "aa552ba1d3a58b5f39620fc6c99039e1f78ac3c3813b4ffce0e29a980c7b96f8",
+          "log_sha256": "f6be57806bb71fc98429ea863c3898cf2ded6dff56e76f97a5876a698843bc55"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 2978668,
+          "sha256": "b555dbeee0d8b6739a648f074ffeff069dde0d6599a2ded570c70fcb809ecf9e",
+          "log_sha256": "4b00b77c1500c35c2309ee2a2ddc2683a19eff383d64e439d37fc54e64a5f346"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 2981391,
+          "sha256": "37e327e0aabc283b03dc83ed1146134a724ddea43089c459b5550c1e948346a5",
+          "log_sha256": "3a305499c28271293148541f7abdc53545ec7bcfc984cb2068aed63acf2f2eb3"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 5235972,
+          "sha256": "dc10fa39e000d581a892063fbcf079662f7853f814606739a5517bc7ab177ac0",
+          "log_sha256": "904072aa02a157afc3909e00fe91b7e4b2956b1735ce4640b667b3d385604b68"
+        }
+      ]
+    },
+    {
+      "tile": "nevada_p25",
+      "valid": 858,
+      "cpu_cycles": 6454846.5,
+      "fpga_cycles": 3548744.5,
+      "cpu_ms_estimate": 9.92941970781295,
+      "fpga_ms_estimate": 5.458994815181556,
+      "cpu_over_fpga": 1.8189098989797658,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 6403224,
+          "sha256": "b145f71441c8538fba3f2a43c8ce6cea17ce31d1a78fca7be3373c563a7c113a",
+          "log_sha256": "8f55638673894e4a44269fa37e707f21e4c32f6e15e3386208011c436d3a1066"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 3558228,
+          "sha256": "b4fdd50beaf3567a1bdfde5144e8faebe0961144f93a4e31dcbf7e0de6755fe6",
+          "log_sha256": "084ba6b504786aa7d55dbdf54337f2a931c7ac578f6718896fa7371d8585d66c"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 3539261,
+          "sha256": "0fb98b5df4114b9d3a37e10180c6270213c5df62b3990c42bf5c684bd0ca4765",
+          "log_sha256": "d53b85fdd56b965ed3e812ed46192639851f0d4e2a4ee78b34be9f2309d68bbe"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 6506469,
+          "sha256": "95954bb35b4bd7d3ce019454110ca289f2f8e6f3bfd9b82c7f8dd24139a95547",
+          "log_sha256": "0b3d88bcf74f3ebe791e54051da34152f1f5d1a468ba29a1d0c8bd7a543f47ce"
+        }
+      ]
+    },
+    {
+      "tile": "nevada_p50",
+      "valid": 1517,
+      "cpu_cycles": 10683442.5,
+      "fpga_cycles": 5430277.5,
+      "cpu_ms_estimate": 16.434222642906605,
+      "fpga_ms_estimate": 8.353336431376523,
+      "cpu_over_fpga": 1.9673842635113952,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 10680342,
+          "sha256": "9c8696665ad9bf7e400ed62461c032dfe9eff86b716504c23ce00f568a1a5d69",
+          "log_sha256": "a3eac33863da4d9f409c6ca909cd3ce2e6182b1ac38b8f970ab565a281e775ec"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 5453378,
+          "sha256": "fc55906678349d8217eb9da30a15812d50b3443ec54ff9088c0b50510826f07f",
+          "log_sha256": "68456d41af154b5976ac5eac2cf1d9d07b52d0129e08f88a5563d343e57c5c43"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 5407177,
+          "sha256": "cee641df2176239310707c2746f532fc5a4ff06b4d9badba29361c5de9562195",
+          "log_sha256": "42319a4382b683b94b2179123d9342bcbcdba3b768e6e985a1297ec75a4178ee"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 10686543,
+          "sha256": "b4e38c31f3cc095809c7702c9d693041d054501408bdaf76e111d45ca194a193",
+          "log_sha256": "cd65511aba1eff15d29f86605b61c0b2ae1beba0e3782e98171d729b702f1c19"
+        }
+      ]
+    },
+    {
+      "tile": "nevada_p75",
+      "valid": 2038,
+      "cpu_cycles": 13858701.0,
+      "fpga_cycles": 6857504.0,
+      "cpu_ms_estimate": 21.31868803295122,
+      "fpga_ms_estimate": 10.548823332050752,
+      "cpu_over_fpga": 2.0209541255827195,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 13846383,
+          "sha256": "9f57df0fa6e6fb618929bacf7f9ea470ffe49f2dfed9cfc42b88b9af2f7b0a9c",
+          "log_sha256": "70f6e3eacafa2d0c7dcf4bc260240a3cb094d0e87545b5a133fecef9d55e2099"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 6855573,
+          "sha256": "e9636b15145e6701d3828d5d27c775b3bb7a2294c71922daa7a46ef1115851b7",
+          "log_sha256": "f1c95235b1bfe73a7f86fc994d2cf27d9cc42e0c518a4f674bf567bdaed7b124"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 6859435,
+          "sha256": "950918ec94a52848063256cfcc806f7b633c765385c7866d7a8a6be26da26985",
+          "log_sha256": "f4d4397cda707229069dd3fc903f0fe89dd7c8acaa4867fa1e03cf37bff6d742"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 13871019,
+          "sha256": "a5e0cb5eeba46a490d4654fa5b5327fda67c2f75d21be78be88f82d36303aa7a",
+          "log_sha256": "0ddaae379f2b10378ce49cd2a4efb42a7836c09d914593bd2ac00430126c23f3"
+        }
+      ]
+    },
+    {
+      "tile": "nevada_p90",
+      "valid": 2429,
+      "cpu_cycles": 16272898.0,
+      "fpga_cycles": 7951864.5,
+      "cpu_ms_estimate": 25.032420849113908,
+      "fpga_ms_estimate": 12.232266108908737,
+      "cpu_over_fpga": 2.0464254641159942,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 16250906,
+          "sha256": "3debad9509b3174667bcdb5f066c41686e26588f223d603485067f422e3ad10f",
+          "log_sha256": "493be7ed7f2498123ef1981bf0d5cdd31bfe3596e812e005eb26629e6affb305"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 7952743,
+          "sha256": "ddd13594fa333dd07a34e6d72db908d73ee6b602dbd580d3e223ee8f9ceb6550",
+          "log_sha256": "7dd79f17505a6fe2f614fed6efa360f4c7cce115b2d418db155698fcb814ca6c"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 7950986,
+          "sha256": "522042dedb145a8ef9a89cf05937549dae92dd247589ff62bcd7e90999d529dc",
+          "log_sha256": "a7c14e6cfc4ed2b0fef78f1495bfba0f24539f84c5f82303108c7d9ea59fb21c"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 16294890,
+          "sha256": "c6168782493140d3489211ad402f40f3cc68e7c9ae71d31f23b737d166277e16",
+          "log_sha256": "807ba90f025c46cfbc51e08945b9284b4bbeeae64aaf3411da53cafde5230107"
+        }
+      ]
+    },
+    {
+      "tile": "tyrol_p10",
+      "valid": 630,
+      "cpu_cycles": 5024743.5,
+      "fpga_cycles": 2913295.5,
+      "cpu_ms_estimate": 7.729507918678627,
+      "fpga_ms_estimate": 4.481490574931996,
+      "cpu_over_fpga": 1.724762730042318,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 4968723,
+          "sha256": "867195c75dd50d53dd9d1ceac4a692f023dda01e94b5d980d85140eba7418050",
+          "log_sha256": "4561c70ef4b81f711df6afeed9e4257aec818418bdccbbc5282db28ba85858f8"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 2915100,
+          "sha256": "e3101931a6be0d7de19fb2a4b1a2bf06acb4ef09d473a22514c188ec4fef8910",
+          "log_sha256": "659fcc9ffbfd7049a27aa056f8473df68319cfb2db0451243af1fa17bbe49a6a"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 2911491,
+          "sha256": "045550b2ea624ecc95dcd786e92d0ba2a8d852fad28ca94035765884783c769c",
+          "log_sha256": "4db0edfae2c4264d225a924b27b686286279f2ee65bed1f75d6c70ba065d924b"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 5080764,
+          "sha256": "f372ae51f1cb395b3c81bae0c9e1c6adca31c1c2e6d4825e3bf3ea5ce11da1c4",
+          "log_sha256": "ca22d34fe787827e38901bcd1d776053cfe9b0452198afa22839a5b0ff335a16"
+        }
+      ]
+    },
+    {
+      "tile": "tyrol_p25",
+      "valid": 720,
+      "cpu_cycles": 5658091.5,
+      "fpga_cycles": 3199213.5,
+      "cpu_ms_estimate": 8.703780213628463,
+      "fpga_ms_estimate": 4.921315104302054,
+      "cpu_over_fpga": 1.7685882795880925,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 5659181,
+          "sha256": "1147c8e26ec759615e073c06ba9df1b26aa82e2b2787195a68573e3b384d433e",
+          "log_sha256": "ec2b281e578b9895f80e678bbf9fa60e4f35c225105be33c09c039f783121ca0"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 3201969,
+          "sha256": "5b625af2377f043450a35d09c7f584a2f177fbd87e36580ebc2a58ee5246b1b3",
+          "log_sha256": "076ae2cccba81104f4db3f88fecd1850a20d14c47013e75cb1f0e19b75840a37"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 3196458,
+          "sha256": "07ed2f5c116a1f7e1fb6ba9a130595be562ecc881315944099a98865aebc930e",
+          "log_sha256": "174452a9775ad88703badbc813d37d2e11a41d5cdae1fd6aae7fa99dbcace809"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 5657002,
+          "sha256": "4abdf5e8419a939d2a1e3a43562ecf9490b3dca17aa0632fd27a603464d32646",
+          "log_sha256": "5fcd171af665734ebf43fde93e74e84eeb054624f2a2f575f7bcfcd81a76f50b"
+        }
+      ]
+    },
+    {
+      "tile": "tyrol_p50",
+      "valid": 1159,
+      "cpu_cycles": 8376132.0,
+      "fpga_cycles": 4402078.5,
+      "cpu_ms_estimate": 12.884912159575398,
+      "fpga_ms_estimate": 6.771669165678792,
+      "cpu_over_fpga": 1.9027675222057034,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 8425275,
+          "sha256": "ca1fd8ee28a518cc8fafa5acebc5992a1a947f3190bd8f523cdd50f658818196",
+          "log_sha256": "c6ab7d880ecc46ee9fb417bb30887edc57ace2953c7906d2fc6b8249a312a4f5"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 4395851,
+          "sha256": "c71831b631849ee38db63ec5c4b901580afbe695a18601a29d0de1f98768da69",
+          "log_sha256": "69c6f5ecaf83632b054f8b827f74e44395c44dbb66b1b118ae6f88581ab9be17"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 4408306,
+          "sha256": "c469ad39ae576a13366cce257a2a540b1ed7d9f2e6e16d4fc9cbf76d22f791a5",
+          "log_sha256": "7f4c5bfbd97700c9e7efea6a258a555d3a88317d7e7b4712fd70405cb6a504f5"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 8326989,
+          "sha256": "29bd5b7492088fec72780fe8a4768ae2501ad43ab74f5d8c669a6f808690f001",
+          "log_sha256": "cf9854b37b8d8a84dfe544b525f9f945b8109a4d5264c6c54ac2bbac6430cb4c"
+        }
+      ]
+    },
+    {
+      "tile": "tyrol_p75",
+      "valid": 1882,
+      "cpu_cycles": 13086292.5,
+      "fpga_cycles": 6432773.5,
+      "cpu_ms_estimate": 20.130500493188304,
+      "fpga_ms_estimate": 9.89546505355269,
+      "cpu_over_fpga": 2.0343157582028963,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 13096748,
+          "sha256": "763f63a054dbabef1efae580724030f4cb2dfcc7688bea9bbb3c3598dfc41ebc",
+          "log_sha256": "de49842893389c71b5354f470c9756cfdf87e30444cd57eb2955db405a757f6d"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 6430009,
+          "sha256": "f9461005a04e50ae12a58f16793cdd9f7e428e0e7207c8b607ef40824fa7cbfc",
+          "log_sha256": "6c9c66b05ad220f40f53a1068f72a86676ddf55aec88c99131dea2c4d4b62aab"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 6435538,
+          "sha256": "db2f5d1b6bd691264d392f4298c564fdcb9ace36d19923ae46389ba72d51c0de",
+          "log_sha256": "5c33d406fe359ccc73adbca4be61a8cff9049928c7da59855cc77035dd98fd3d"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 13075837,
+          "sha256": "d56e9f22a7998cf6807a0dd386596d22b4077fad69587ee2643e26c9d658694b",
+          "log_sha256": "70bb3eab9dd3048c6584fd6487b70d632f61a590b0a64343e49b7f4e59f8b217"
+        }
+      ]
+    },
+    {
+      "tile": "tyrol_p90",
+      "valid": 2342,
+      "cpu_cycles": 15805666.5,
+      "fpga_cycles": 7714069.5,
+      "cpu_ms_estimate": 24.313683747587017,
+      "fpga_ms_estimate": 11.866468663621792,
+      "cpu_over_fpga": 2.048940121682855,
+      "rows": [
+        {
+          "trial": "cpuA",
+          "first_cycles": 15868221,
+          "sha256": "83e9d6ccb4b1a446d3e005c19579946ea0030cd526348f56b977b285920f9bf0",
+          "log_sha256": "978c7985759ca1701ada0aa1f797cee1d886a62627252b1c4532f1fdefeff7ab"
+        },
+        {
+          "trial": "fpgaA",
+          "first_cycles": 7713598,
+          "sha256": "5b7b5abe4b2f90c3f9e430f7d4b66f8319fecbb2eb3bcecc974b01cd61aeeb31",
+          "log_sha256": "5eb4214b0781e0cb23682a9bf0d5475b5edc78fcd219cf8ed4731e68319a1d2d"
+        },
+        {
+          "trial": "fpgaB",
+          "first_cycles": 7714541,
+          "sha256": "393a084d388bb155c01e68d55ca4ee1a7ec0d8ed706220d800a6d2acd06be838",
+          "log_sha256": "9e5ef1898069f1a18484438e44f1791bade086dbd0a4c810516410acfd0a8243"
+        },
+        {
+          "trial": "cpuB",
+          "first_cycles": 15743112,
+          "sha256": "966a9654e24a684ebc0faf3f6b134526a151e1e1ddfea4f38c70e81f04ada1ff",
+          "log_sha256": "8fd8e057a80f16f96ba40edd6a14501eec80510c148dd0ccc5ce0bc321c0f6d9"
+        }
+      ]
+    }
+  ]
+}
